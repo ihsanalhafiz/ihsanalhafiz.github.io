@@ -1,0 +1,31 @@
+<!-- Front page teaser for the game at /game/. Turn it on with "chip_game" in the front matter of _pages/about.md. -->
+<link rel="stylesheet" href="{{ '/assets/css/chip-game.css' | relative_url | bust_file_cache }}">
+<a class="cg-teaser" href="{{ '/game/' | relative_url }}">
+  <span class="cg-teaser-text">
+    <span class="cg-teaser-title">Beat the Brain</span>
+    The brain runs on about 20 watts. Drag blocks onto a chip and see if your design can keep up.
+    <br>
+    <span class="cg-teaser-play">Play the chip design game</span>
+  </span>
+  <svg class="cg-teaser-chip" viewBox="0 0 300 140" aria-hidden="true">
+    <path class="cg-teaser-wire" d="M36 70H70V14H250" />
+    <path class="cg-teaser-wire" d="M36 70H70V46H250" />
+    <path class="cg-teaser-wire" d="M36 70H70V78H250" />
+    <path class="cg-teaser-wire" d="M36 70H70V110H250" />
+    <circle class="cg-teaser-dot" cx="120" cy="14" r="5" style="--cg-distance: 130px; animation-delay: 0.0s" />
+    <circle class="cg-teaser-dot" cx="120" cy="46" r="5" style="--cg-distance: 130px; animation-delay: 0.5s" />
+    <circle class="cg-teaser-dot" cx="120" cy="78" r="5" style="--cg-distance: 130px; animation-delay: 0.9s" />
+    <circle class="cg-teaser-dot" cx="120" cy="110" r="5" style="--cg-distance: 130px; animation-delay: 1.3s" />
+    <circle class="cg-teaser-dot" cx="120" cy="14" r="5" style="--cg-distance: 130px; animation-delay: 1.7s" />
+    <circle class="cg-teaser-dot" cx="120" cy="78" r="5" style="--cg-distance: 130px; animation-delay: 2.1s" />
+    <rect class="cg-teaser-filter" x="8" y="50" width="40" height="40" rx="6" />
+    <rect class="cg-teaser-memory" x="94" y="2" width="52" height="24" rx="5" />
+    <rect class="cg-teaser-unit" x="230" y="2" width="40" height="24" rx="5" />
+    <rect class="cg-teaser-memory" x="94" y="34" width="52" height="24" rx="5" />
+    <rect class="cg-teaser-unit" x="230" y="34" width="40" height="24" rx="5" />
+    <rect class="cg-teaser-memory" x="94" y="66" width="52" height="24" rx="5" />
+    <rect class="cg-teaser-unit" x="230" y="66" width="40" height="24" rx="5" />
+    <rect class="cg-teaser-memory" x="94" y="98" width="52" height="24" rx="5" />
+    <rect class="cg-teaser-unit" x="230" y="98" width="40" height="24" rx="5" />
+  </svg>
+</a>

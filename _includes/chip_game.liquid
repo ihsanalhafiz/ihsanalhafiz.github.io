@@ -1,0 +1,80 @@
+<!-- The game itself is in assets/js/chip-game.js. Levels are defined at the top of that file. -->
+<link rel="stylesheet" href="{{ '/assets/css/chip-game.css' | relative_url | bust_file_cache }}">
+
+<noscript><p>This game needs JavaScript. Please turn it on in your browser to play.</p></noscript>
+
+<div id="chip-game" class="cg" hidden>
+  <div class="cg-levels" data-cg="levels" role="group" aria-label="Levels"></div>
+
+  <h2 class="cg-goal" data-cg="goal"></h2>
+  <p class="cg-brief" data-cg="brief"></p>
+
+  <div class="cg-main">
+    <div class="cg-stage">
+      <div class="cg-board" data-cg="board" role="group" aria-label="Chip, 6 columns by 4 rows"></div>
+      <div class="cg-tools">
+        <button type="button" class="cg-button cg-button-main" data-cg="run">Run</button>
+        <button type="button" class="cg-button" data-cg="remove" disabled>Remove</button>
+        <button type="button" class="cg-button" data-cg="undo" disabled>Undo</button>
+        <button type="button" class="cg-button" data-cg="reset">Reset</button>
+      </div>
+      <p class="cg-message" data-cg="message" role="status"></p>
+    </div>
+
+    <div class="cg-side">
+      <h3 class="cg-heading">Blocks</h3>
+      <div class="cg-palette" data-cg="palette"></div>
+      <h3 class="cg-heading">Your chip</h3>
+      <div class="cg-meters">
+        {% assign cg_meters = 'cycles,energy,area' | split: ',' %}
+        {% for meter in cg_meters %}
+          <div class="cg-meter" data-cg="meter-{{ meter }}" data-state="empty">
+            <span class="cg-meter-name">{{ meter | capitalize }}</span>
+            <span class="cg-meter-value"></span>
+            <span class="cg-meter-bar"><span class="cg-meter-fill"></span></span>
+            <span class="cg-meter-target"></span>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <section class="cg-result" data-cg="result" aria-label="Result" hidden>
+    <div class="cg-result-head">
+      <h3 data-cg="resultTitle"></h3>
+      <span class="cg-result-stars" data-cg="resultStars" role="img"></span>
+    </div>
+    <p data-cg="resultText"></p>
+    <p data-cg="research" hidden>
+      I design FPGA accelerators for brain-like neural networks in my PhD at KTH.
+      <a href="{{ '/publications/' | relative_url }}">Read my publications</a> to see what real designs look like.
+    </p>
+    <p class="cg-hint" data-cg="resultHint"></p>
+    <table class="cg-table">
+      <thead>
+        <tr>
+          <th scope="col">Design</th>
+          <th scope="col">Cycles</th>
+          <th scope="col">Energy</th>
+          <th scope="col">Area</th>
+        </tr>
+      </thead>
+      <tbody data-cg="resultRows"></tbody>
+    </table>
+    <div class="cg-tools">
+      <button type="button" class="cg-button cg-button-main" data-cg="next">Next level</button>
+      <button type="button" class="cg-button" data-cg="share">Copy link to this design</button>
+    </div>
+  </section>
+
+  <details class="cg-about">
+    <summary>How realistic is this?</summary>
+    <p>
+      The chip is simulated cycle by cycle, so your score comes from your own design. The model is simplified: every read and calculation takes one
+      cycle, blocks are wired automatically, and shared wiring is free. Energy and area use made-up units. What they keep from real hardware is the
+      trade-off: reading memory and moving data usually cost more energy than the calculation itself.
+    </p>
+  </details>
+</div>
+
+<script defer src="{{ '/assets/js/chip-game.js' | relative_url | bust_file_cache }}"></script>

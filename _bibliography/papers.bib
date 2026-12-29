@@ -1,6 +1,40 @@
 ---
 ---
 
+@inproceedings{al_hafiz_neuroring_2026,
+  title = {{NeuroRing}: {Scaling} {Spiking} {Neural} {Networks} via {Multi}-{FPGA} {Bidirectional} {Ring} {Topologies} and {Stream}-{Dataflow} {Architectures}},
+  author = {Al Hafiz, Muhammad Ihsan and Podobas, Artur},
+  booktitle = {Euro-Par 2026: Parallel Processing},
+  publisher = {Springer Nature Switzerland},
+  month = aug,
+  year = {2026},
+  pages = {329--343},
+  isbn = {978-3-032-35248-4},
+  doi = {10.1007/978-3-032-35248-4_23},
+  arxiv = {2604.28059},
+  abstract = {Spiking neural networks (SNNs) are a promising paradigm for energy-efficient event-driven computation, but large-scale SNN execution remains challenging because sparse spike communication and synchronization can dominate runtime. Existing solutions across CPU, GPU, ASIC, and FPGA platforms offer different trade-offs between programmability, efficiency, and scalability. To address this gap, we present NeuroRing, a modular and scalable SNN accelerator based on a stream-dataflow architecture and a bidirectional ring topology, implemented in High-Level Synthesis (HLS) on FPGAs. NeuroRing supports modular single- and multi-FPGA deployment and is compatible with existing SNN workflows through integration with the NEST simulator. We evaluate NeuroRing on the cortical microcircuit benchmark and a Sudoku constraint-satisfaction workload. Results show that NeuroRing preserves the key activity statistics of the NEST reference model, achieves faster-than-real-time execution of the full-scale cortical microcircuit with a real-time factor (RTF) of 0.83, exhibits meaningful strong and weak scaling, and provides competitive energy efficiency on two programmable FPGAs. These results position NeuroRing as a flexible and scalable platform for both neuroscience simulation and broader event-driven applications.},
+  abbr = {Euro-Par 2026},
+  selected = {true}
+}
+
+@inproceedings{al_hafiz_embedded_2025,
+	title = {Embedded {FPGA} {Acceleration} of {Brain}-{Like} {Neural} {Networks}: {Online} {Learning} to {Scalable} {Inference}},
+	issn = {2771-3075},
+	shorttitle = {Embedded {FPGA} {Acceleration} of {Brain}-{Like} {Neural} {Networks}},
+	url = {https://ieeexplore.ieee.org/abstract/document/11310971},
+	doi = {10.1109/MCSoC67473.2025.00060},
+	abstract = {Edge AI increasingly requires models that learn and adapt on-device under a tight energy budget. Mainstream deep learning models, while powerful, are often overparameterized, energy-hungry and dependent on cloud connectivity. Brain-Like Neural Networks (BLNNs), such as the Bayesian Confidence Propagation Neural Network (BCPNN), propose a neuromorphic alternative by mimicking cortical architecture and biologically constrained learning. They offer sparse architectures with local learning rules and unsupervised/semi-supervised learning, making them well-suited for low-power edge intelligence. However, existing BCPNN implementations rely on GPUs or datacenter FPGAs. This work presents the first embedded FPGA accelerator for BCPNN on a Zynq UltraScale+ SoC (ZCU104) using High-Level Synthesis. We implement both online learning and inference-only kernels with configurable precision (FP32, FP16, and mixed FP16/FXP16). Evaluated on MNIST, Pneumonia, and Breast Cancer datasets, our accelerator delivers up to 17.55\% lower latency and 94.1\% energy savings over ARM baselines. Our work brings practical, brain-like online learning and scalable inference to edge devices.},
+	urldate = {2026-05-06},
+	booktitle = {2025 {IEEE} 18th {International} {Symposium} on {Embedded} {Multicore}/{Many}-core {Systems}-on-{Chip} ({MCSoC})},
+	author = {Al Hafiz, Muhammad Ihsan and Ravichandran, Naresh and Lansner, Anders and Herman, Pawel and Podobas, Artur},
+	month = dec,
+	year = {2025},
+	keywords = {Accuracy, Adaptation models, BCPNN, Biological neural networks, Biological system modeling, BLNN, Brain modeling, Embedded, Field programmable gate arrays, FPGA, HLS, Kernel, Neuromorphic, Neuromorphics, Pneumonia, Scalability},
+	pages = {331--338},
+  abbr = {MCSoC 2025},
+  selected          = {true}
+}
+
 @InProceedings{10.1007/978-3-031-87995-1_12,
   author="Al Hafiz, Muhammad Ihsan
   and Ravichandran, Naresh
@@ -20,27 +54,8 @@
   pages="196--213",
   abstract="Brain-like algorithms are attractive and emerging alternatives to classical deep learning methods for use in various machine learning applications. Brain-like systems can feature local learning rules, both unsupervised/semi-supervised learning and different types of plasticity (structural/synaptic), allowing them to potentially be faster and more energy-efficient than traditional machine learning alternatives. Among the more salient brain-like algorithms are Bayesian Confidence Propagation Neural Networks (BCPNNs). BCPNN is an important tool for both machine learning and computational neuroscience research, and recent work shows that BCPNN can reach state-of-the-art performance in tasks such as learning and memory recall compared to other models. Unfortunately, BCPNN is primarily executed on slow general-purpose processors (CPUs) or power-hungry graphics processing units (GPUs), reducing the applicability of using BCPNN in Edge systems, among others. In this work, we design a reconfigurable stream-based accelerator for BCPNN using Field-Programmable Gate Arrays (FPGA) using Xilinx Vitis High-Level Synthesis (HLS) flow. Furthermore, we model our accelerator's performance using first principles, and we empirically show that our proposed accelerator (full-featured kernel non-structural plasticity) is between 1.3x - 5.3x faster than an Nvidia A100 GPU while at the same time consuming between 2.62x - 3.19x less power and 5.8x - 16.5x less energy without any degradation in performance.",
   isbn="978-3-031-87995-1",
+  doi="10.1007/978-3-031-87995-1_12",
   abbr = {ARC 2025},
-  selected          = {true}
-}
-
-
-@inproceedings{al_hafiz_embedded_2025,
-	title = {Embedded {FPGA} {Acceleration} of {Brain}-{Like} {Neural} {Networks}: {Online} {Learning} to {Scalable} {Inference}},
-	issn = {2771-3075},
-	shorttitle = {Embedded {FPGA} {Acceleration} of {Brain}-{Like} {Neural} {Networks}},
-	url = {https://ieeexplore.ieee.org/abstract/document/11310971},
-	doi = {10.1109/MCSoC67473.2025.00060},
-	abstract = {Edge AI increasingly requires models that learn and adapt on-device under a tight energy budget. Mainstream deep learning models, while powerful, are often overparameterized, energy-hungry and dependent on cloud connectivity. Brain-Like Neural Networks (BLNNs), such as the Bayesian Confidence Propagation Neural Network (BCPNN), propose a neuromorphic alternative by mimicking cortical architecture and biologicallyconstrained learning. They offer sparse architectures with local learning rules and unsupervised/semi-supervised learning, making them well-suited for low-power edge intelligence. However, existing BCPNN implementations rely on GPUs or datacenter FPGAs. This work presents the first embedded FPGA accelerator for BCPNN on a Zynq UltraScale+ SoC (ZCU104) using High-Level Synthesis. We implement both online learning and inference-only kernels with configurable precision (FP32, FP16, and mixed FP16/FXP16). Evaluated on MNIST, Pneumonia, and Breast Cancer datasets, our accelerator delivers up to 17.55\% lower latency and 94.1\% energy savings over ARM baselines. Our work brings practical, brain-like online learning and scalable inference to edge devices.},
-	urldate = {2026-05-06},
-	booktitle = {2025 {IEEE} 18th {International} {Symposium} on {Embedded} {Multicore}/{Many}-core {Systems}-on-{Chip} ({MCSoC})},
-	author = {Al Hafiz, Muhammad Ihsan and Ravichandran, Naresh and Lansner, Anders and Herman, Pawel and Podobas, Artur},
-	month = dec,
-	year = {2025},
-	note = {ISSN: 2771-3075},
-	keywords = {Accuracy, Adaptation models, BCPNN, Biological neural networks, Biological system modeling, BLNN, Brain modeling, Embedded, Field programmable gate arrays, FPGA, HLS, Kernel, Neuromorphic, Neuromorphics, Pneumonia, Scalability},
-	pages = {331--338},
-  abbr = {MCSoC 2025},
   selected          = {true}
 }
 

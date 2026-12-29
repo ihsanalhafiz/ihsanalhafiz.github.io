@@ -62,6 +62,17 @@
   .navbar-nav .nav-item .nav-link {
     color: var(--global-text-color);
 
+    // Slightly tighter than the default 0.5rem, so that all menu items fit on one line.
+    @media (min-width: 576px) {
+      padding-left: 0.3125rem;
+      padding-right: 0.3125rem;
+    }
+
+    @media (min-width: 992px) {
+      padding-left: 0.375rem;
+      padding-right: 0.375rem;
+    }
+
     &:hover {
       color: var(--global-hover-color);
     }

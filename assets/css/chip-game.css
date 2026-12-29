@@ -491,6 +491,14 @@ html[data-theme="dark"] .cg {
   font-weight: 600;
 }
 
+.cg-explore {
+  margin: 1.5rem 0 0;
+}
+
+.cg-explore a {
+  text-decoration: underline;
+}
+
 .cg-about {
   max-width: 65ch;
   margin-top: 1.5rem;

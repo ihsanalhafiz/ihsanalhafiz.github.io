@@ -1,0 +1,68 @@
+<!-- The texts and the animated models are in assets/js/arch-explorer.js. -->
+<link rel="stylesheet" href="{{ '/assets/css/arch-explorer.css' | relative_url | bust_file_cache }}">
+
+<noscript><p>This page needs JavaScript for its animated models. Please turn it on in your browser.</p></noscript>
+
+<div id="arch-explorer" class="ax" hidden>
+  <nav class="ax-map" data-ax="map" aria-label="Computer architectures"></nav>
+  <p class="ax-progress" data-ax="progress"></p>
+
+  <article class="ax-chapter">
+    <p class="ax-when" data-ax="when"></p>
+    <h2 class="ax-title" data-ax="title" tabindex="-1"></h2>
+    <p class="ax-idea" data-ax="idea"></p>
+
+    <div class="ax-main">
+      <div class="ax-left">
+        <svg class="ax-stage" data-ax="stage" viewBox="0 0 480 300" role="group"></svg>
+        <div class="ax-transport">
+          <button type="button" class="ax-button ax-button-main" data-ax="play">Play</button>
+          <button type="button" class="ax-button" data-ax="step">Step</button>
+          <button type="button" class="ax-button" data-ax="restart">Restart</button>
+        </div>
+        <p class="ax-narration" data-ax="narration" aria-live="polite"></p>
+      </div>
+      <div class="ax-side">
+        <div class="ax-controls" data-ax="controls"></div>
+        <dl class="ax-stats" data-ax="stats"></dl>
+        <div class="ax-try">
+          <h3>Try this</h3>
+          <p data-ax="try"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ax-facts">
+      <section>
+        <h3>Think of it like</h3>
+        <p data-ax="like"></p>
+      </section>
+      <section>
+        <h3>Where you find it</h3>
+        <p data-ax="today"></p>
+        <p data-ax="source"></p>
+      </section>
+      <section>
+        <h3>The catch</h3>
+        <p data-ax="catch"></p>
+      </section>
+    </div>
+
+    <p class="ax-more" data-ax="more" hidden>
+      I design FPGA accelerators for brain-like neural networks in my PhD at KTH.
+      <a href="{{ '/publications/' | relative_url }}">Read my publications</a>, or
+      <a href="{{ '/game/' | relative_url }}">design your own chip in the game</a>.
+    </p>
+
+    <div class="ax-pager">
+      <a class="ax-button" data-ax="prev" href="#"></a>
+      <a class="ax-button ax-button-main" data-ax="next" href="#"></a>
+    </div>
+  </article>
+
+  <p class="ax-note">
+    These models are simplified to show one idea each. Cycle counts are for comparing designs on this page, not measurements of real products.
+  </p>
+</div>
+
+<script defer src="{{ '/assets/js/arch-explorer.js' | relative_url | bust_file_cache }}"></script>

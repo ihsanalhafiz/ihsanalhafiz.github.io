@@ -58,14 +58,21 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/supervision/";
           },
-        },{id: "nav-beat-the-brain",
-          title: "Beat the Brain",
-          description: "The brain runs on about 20 watts. Can you design a chip that thinks as efficiently?",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/game/";
-          },
-        },{id: "post-play-with-always-comb-and-always-ff-in-systemverilog",
+        },{id: "dropdown-inside-the-computer",
+              title: "Inside the Computer",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/architecture/";
+              },
+            },{id: "dropdown-beat-the-brain",
+              title: "Beat the Brain",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/game/";
+              },
+            },{id: "post-play-with-always-comb-and-always-ff-in-systemverilog",
         
           title: "play with always_comb and always_ff in systemverilog",
         

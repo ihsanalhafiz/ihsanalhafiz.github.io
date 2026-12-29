@@ -9,5 +9,4 @@ nav_order: 7
 profiles:
   - align: right
     content: supervision.md
-
 ---

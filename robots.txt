@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://ihsanalhafiz.github.io/sitemap.xml
+Sitemap: https://ihsanalhafiz.me/sitemap.xml
